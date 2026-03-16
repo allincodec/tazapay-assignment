@@ -25,6 +25,21 @@ Select:
 
 ---
 
+## Add 50 event Multiple times
+
+```
+==============================
+       Tazapay Queue CLI      
+==============================
+1. Add event
+2. Add 50 random events
+3. Metrics
+4. Shutdown
+   ==============================
+   Select:   50 random events queued.
+   3
+```
+
 ## Metrics
 
 Select **3** from the menu to see a live snapshot:
